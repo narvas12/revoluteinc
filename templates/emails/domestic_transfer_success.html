@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Domestic Transfer Confirmation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin: 0; padding: 0; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; line-height: 1.5; color: #333333; background-color: #f5f7fa;">
+    <!-- Main Container -->
+    <div style="max-width: 600px; margin: 20px auto; background: #ffffff; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); overflow: hidden;">
+        
+        <!-- Header -->
+        <div style="background: linear-gradient(135deg, #ee550e 0%, #ee550e 100%); padding: 25px 30px; text-align: center;">
+            <h1 style="margin: 0; color: white; font-size: 22px; font-weight: 600;">Domestic Transfer Confirmation</h1>
+        </div>
+        
+        <!-- Content -->
+        <div style="padding: 30px;">
+            <!-- Greeting -->
+            <h2 style="margin-top: 0; margin-bottom: 20px; color: #2d3748; font-size: 20px;">Hello {{ user.first_name }},</h2>
+            
+            <!-- Success Message -->
+            <div style="background: #f0f7ff; border-left: 4px solid #ee550e; padding: 15px; margin-bottom: 25px; border-radius: 0 4px 4px 0;">
+                <p style="margin: 0; font-size: 16px; color: #2d3748;">
+                    Your domestic transfer of <strong style="color: #ee550e; font-size: 18px;">${{ amount }}</strong> was successful.
+                </p>
+            </div>
+            
+            <!-- Transfer Details -->
+            <div style="border: 1px solid #e2e8f0; border-radius: 6px; overflow: hidden; margin-bottom: 30px;">
+                <div style="background: #f8fafc; padding: 12px 20px; border-bottom: 1px solid #e2e8f0;">
+                    <h3 style="margin: 0; font-size: 16px; color: #ee550e; font-weight: 600;">Transfer Details</h3>
+                </div>
+                <div style="padding: 0;">
+                    <table style="width: 100%; border-collapse: collapse;">
+                        <tr>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; font-weight: 500; color: #4a5568;">Amount:</td>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; color: #2d3748; text-align: right; font-weight: 500;">${{ amount }}</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; font-weight: 500; color: #4a5568;">Beneficiary:</td>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; color: #2d3748; text-align: right;">{{ beneficiary_account_name }}</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; font-weight: 500; color: #4a5568;">Account No:</td>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; color: #2d3748; text-align: right;">{{ beneficiary_account_no }}</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; font-weight: 500; color: #4a5568;">Bank:</td>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; color: #2d3748; text-align: right;">{{ bank_name }}</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; font-weight: 500; color: #4a5568;">Account Type:</td>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; color: #2d3748; text-align: right;">{{ account_type }}</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; font-weight: 500; color: #4a5568;">Narration:</td>
+                            <td style="padding: 12px 20px; border-bottom: 1px solid #edf2f7; color: #2d3748; text-align: right;">{{ narration }}</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 12px 20px; font-weight: 500; color: #4a5568;">Date:</td>
+                            <td style="padding: 12px 20px; color: #2d3748; text-align: right;">{{ date }}</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+            
+            <!-- Footer Text -->
+            <p style="margin-bottom: 0; color: #4a5568; font-size: 15px; text-align: center;">
+                Thank you for using our service. If you have any questions, please contact our support team.
+            </p>
+        </div>
+        
+        <!-- Footer -->
+        <div style="background: #f8fafc; padding: 20px; text-align: center; border-top: 1px solid #e2e8f0;">
+            <p style="margin: 0; color: #718096; font-size: 13px;">
+                © 2025 First Revolute INC. All rights reserved.<br>
+                1201 North Broad Street Woodbury, NJ 08096
+            </p>
+        </div>
+    </div>
+</body>
+</html>

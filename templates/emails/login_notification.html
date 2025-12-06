@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Notification</title>
+</head>
+<body style="font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f9f9f9;">
+    <div class="container" style="max-width: 600px; margin: 0 auto; background-color: white; border: 1px solid #ddd; border-radius: 8px; overflow: hidden;">
+        <div class="logo" style="text-align: center; padding: 20px;">
+            <img src="https://tinypic.host/images/2025/04/13/ChatGPT-Image-Apr-13-2025-12_39_25-AM.png" alt="Company Logo" style="max-width: 100%; height: auto;">
+        </div>
+        <div class="header" style="background-color: orange; padding: 20px; text-align: center; color: white; font-size: 24px; font-weight: bold;">
+            Login Notification
+        </div>
+        <div class="content" style="padding: 20px;">
+            <p style="font-size: 16px; line-height: 1.6; margin: 10px 0;">Hello,</p>
+            <p style="font-size: 16px; line-height: 1.6; margin: 10px 0;">We noticed you just logged into your account from an unauthorized browser.</p>
+            <table class="details-table" style="width: 100%; border-collapse: collapse; margin: 20px 0;">
+                <tr>
+                    <th style="border: 1px solid #ddd; padding: 10px; text-align: left; background-color: #f4f4f4;">Device</th>
+                    <td style="border: 1px solid #ddd; padding: 10px; text-align: left;">{{ device_info }}</td>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #ddd; padding: 10px; text-align: left; background-color: #f4f4f4;">IP Address</th>
+                    <td style="border: 1px solid #ddd; padding: 10px; text-align: left;">{{ ip_address }}</td>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #ddd; padding: 10px; text-align: left; background-color: #f4f4f4;">Date</th>
+                    <td style="border: 1px solid #ddd; padding: 10px; text-align: left;">{{ login_date }}</td>
+                </tr>
+            </table>
+            <p style="font-size: 16px; line-height: 1.6; margin: 10px 0;">For more detailed information about any of our products or services, please refer to our website, or visit any of our convenient locations. You may contact us by phone at.</p>
+            <p style="font-size: 16px; line-height: 1.6; margin: 10px 0;">Respectfully,</p>
+        </div>
+        <div class="footer" style="background-color: #ffecd1; padding: 15px; text-align: center;">
+            <p style="margin: 0;"><strong>Need more help?</strong></p>
+            <p style="margin: 0;"><a href="#" style="text-decoration: none; color: #007bff;">We're here to help you out</a></p>
+        </div>
+        <div class="unsubscribe" style="text-align: center; font-size: 12px; color: #999; margin: 10px 0;">
+            If these emails get annoying, please feel free to <a href="#" style="color: #007bff;">unsubscribe</a>.
+        </div>
+    </div>
+</body>
+</html>
